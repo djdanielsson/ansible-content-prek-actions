@@ -31,7 +31,7 @@ hooks = [
     "antsibull-changelog==0.38.0",
 ]
 galaxy-importer = [
-    "galaxy-importer==0.4.44",
+    "galaxy-importer==0.4.45",
 ]
 
 [tool.setuptools.packages.find]
