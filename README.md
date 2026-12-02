@@ -26,7 +26,7 @@ as their dependency. This is the official Ansible meta-package that bundles
 `ansible-lint`, `ansible-core`, `ansible-builder`, `tox-ansible`, `pyyaml`, and
 more -- all at versions tested to work together.
 
-The `galaxy-importer` hook uses `galaxy-importer==0.4.44` in its own isolated
+The `galaxy-importer` hook uses `galaxy-importer==0.4.45` in its own isolated
 environment because galaxy-importer pins an older ansible-lint that conflicts
 with ansible-dev-tools.
 
@@ -49,7 +49,7 @@ Add to your collection's `.pre-commit-config.yaml`:
 ```yaml
 repos:
   - repo: https://github.com/djdanielsson/ansible-content-prek-actions
-    rev: v26.11.2
+    rev: v26.11.3
     hooks:
       - id: ansible-lint
       - id: changelog
@@ -75,7 +75,7 @@ That's it -- dependencies are installed automatically into isolated environments
 ```yaml
 repos:
   - repo: https://github.com/djdanielsson/ansible-content-prek-actions
-    rev: v26.11.2
+    rev: v26.11.3
     hooks:
       # Fast hooks -- run on every commit
       - id: ansible-lint
@@ -95,7 +95,7 @@ repos:
 ```toml
 [[repos]]
 repo = "https://github.com/djdanielsson/ansible-content-prek-actions"
-rev = "v26.11.2"
+rev = "v26.11.3"
 hooks = [
   # Fast hooks -- run on every commit
   { id = "ansible-lint" },
@@ -129,7 +129,7 @@ isolated environment):
 hooks:
   - id: galaxy-importer
     additional_dependencies:
-      - galaxy-importer==0.4.44
+      - galaxy-importer==0.4.45
 ```
 
 ## Updates and Releases
@@ -200,7 +200,7 @@ hooks:
 Builds the Ansible collection tarball and runs
 [galaxy-importer](https://github.com/ansible/galaxy-importer) validation on it.
 
-Uses `galaxy-importer==0.4.44` in its own isolated environment (separate from
+Uses `galaxy-importer==0.4.45` in its own isolated environment (separate from
 ansible-dev-tools due to ansible-lint version conflicts).
 
 ### sanity
